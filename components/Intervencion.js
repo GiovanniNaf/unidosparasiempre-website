@@ -1,46 +1,44 @@
 import React from 'react';
+import ButtonLink from '@/components/ui/ButtonLink';
+import { Card, CardText, CardTitle } from '@/components/ui/Card';
+import { Section, SectionHeading } from '@/components/ui/Section';
+import { site } from '@/data/site';
+import { Stagger } from '@/components/ui/Motion';
 
 const ProgramaIntervencion = () => {
   return (
-    <section className="py-20 bg-blue-800 mh-[100vh]">
-      <div className="max-w-7xl mx-auto px-4">
-        {/* Título principal */}
-        <div className="text-center mb-12">
-          <h2 className="text-4xl font-bold text-white">
-            Programa de <span className="text-green-500">Intervención en Crisis</span>
-          </h2>
-        </div>
+    <Section id="intervencion" tone="800">
+      <SectionHeading title="Programa de" accent="Intervención en Crisis" />
+      <Stagger className="grid grid-cols-1 md:grid-cols-2 gap-8" stagger={0.15}>
+        <Card padding="p-8 md:p-10">
+          <CardTitle className="text-2xl">¿Qué es?</CardTitle>
+          <CardText className="text-[17px]">
+            Es un modelo de intervención para acercarse al adicto, ayudando a las familias a lograr que
+            sus seres queridos venzan sus resistencias y acepten recibir tratamiento.
+          </CardText>
+          <CardText className="text-[17px]">
+            Se realiza con un equipo multidisciplinario —familiares, amigos y miembros significativos de
+            la comunidad— acompañados por un profesional en adicciones especialmente entrenado.
+          </CardText>
+        </Card>
 
-        {/* Contenido del programa */}
-        <div className="bg-blue-100 rounded-lg shadow-lg p-8">
-          <h3 className="text-2xl font-semibold text-gray-800 mb-4">¿Qué es?</h3>
-          <p className="text-gray-700 mb-6">
-            Es un modelo de intervención para acercarse al adicto ayudando a las familias a lograr que sus seres queridos puedan vencer sus resistencias y convencerlas de recibir tratamiento.
-          </p>
-          <p className="text-gray-700 mb-6">
-            A través de un equipo multidisciplinario, familiares, amigos, miembros de la comunidad que sean significantes, acompañados por un profesional en las adicciones especialmente entrenado para tal caso.
-          </p>
-
-          <h3 className="text-2xl font-semibold text-gray-800 mb-4">¿Cómo contratarlo?</h3>
-          <p className="text-gray-700 mb-6">
-            Llame a nuestra línea de ayuda. Estamos disponibles las 24 horas del día, los 7 días de la semana, para atender cualquier emergencia. Podemos ir a cualquier parte de la república.
-          </p>
-          <p className="text-gray-700 mb-6">
-            Los costos difieren de acuerdo a presupuesto y plan de intervención.
-          </p>
-
-          {/* Botón para contactar */}
-          <div className="text-center">
-            <a
-              href="/contacto"
-              className="bg-green-500 text-white py-3 px-8 rounded-lg text-base font-semibold hover:bg-green-600 transition duration-300"
-            >
-              Llame a nuestra línea de ayuda
-            </a>
+        <Card padding="p-8 md:p-10">
+          <CardTitle className="text-2xl">¿Cómo contratarlo?</CardTitle>
+          <CardText className="text-[17px]">
+            Llame a nuestra línea de ayuda. Estamos disponibles las 24 horas del día, los 7 días de la
+            semana, para atender cualquier emergencia. Podemos ir a cualquier parte de la república.
+          </CardText>
+          <CardText className="text-[17px]">
+            Los costos difieren de acuerdo con el presupuesto y el plan de intervención.
+          </CardText>
+          <div className="mt-auto pt-2">
+            <ButtonLink href={site.phoneHref} size="md" shape="rounded-lg">
+              Llamar a la línea de ayuda
+            </ButtonLink>
           </div>
-        </div>
-      </div>
-    </section>
+        </Card>
+      </Stagger>
+    </Section>
   );
 };
 

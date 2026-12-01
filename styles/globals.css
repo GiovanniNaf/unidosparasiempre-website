@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Fondo blanco y texto negro en cualquier modo (claro u oscuro). */
+:root {
+  --background: #fffefe;
+  --foreground: #000000;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Urbanist, Helvetica, sans-serif;
+}
+
+/* Contenido de los artículos del blog (HTML de content/blog/*.html). */
+@layer components {
+  .post-content {
+    @apply text-[17px] leading-relaxed text-gray-700;
+  }
+  .post-content > * + * {
+    @apply mt-5;
+  }
+  .post-content h2 {
+    @apply mt-10 text-2xl font-extrabold text-gray-800;
+  }
+  .post-content strong {
+    @apply font-bold text-gray-800;
+  }
+  .post-content a {
+    @apply font-semibold text-blue-600 underline hover:text-blue-700;
+  }
+  .post-content ul {
+    @apply list-disc pl-6 space-y-2 marker:text-green-500;
+  }
+  .post-content ol {
+    @apply list-decimal pl-6 space-y-2 marker:font-bold marker:text-blue-600;
+  }
+  .post-content li > p {
+    @apply m-0;
+  }
+  .post-content blockquote {
+    @apply rounded-r-xl border-l-4 border-green-500 bg-blue-50 px-6 py-4 text-gray-700;
+  }
+  .post-content blockquote > * + * {
+    @apply mt-3;
+  }
+  .post-content img {
+    @apply mx-auto my-8 h-auto w-auto max-w-full rounded-xl shadow-md;
+  }
+  .post-content hr {
+    @apply my-10 border-gray-200;
+  }
+}

@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# fotos originales del equipo (~5 MB c/u, fondo negro); se usan las de public/images/equipo/
+/public/images/FOTO_*.png
