@@ -15,12 +15,12 @@ npm run lint    # ESLint (eslint . con next/core-web-vitals)
 
 No hay tests. Antes de terminar un cambio, verifica con `npm run lint` y `npm run build`.
 
-> `lint` usa `eslint .` directamente porque `next lint` en Next 15.1.5 falla con
+> `lint` usa `eslint .` directamente porque `next lint` en Next 15.1 falla con
 > "Cannot serialize key 'parse' in parser".
 
 ## Stack
 
-- Next.js 15 con **Pages Router** (`pages/`). No hay App Router: no crees `app/`.
+- Next.js 15 (15.1.12) con **Pages Router** (`pages/`). No hay App Router: no crees `app/`.
 - React 19, JavaScript (sin TypeScript).
 - Tailwind CSS 3 (`tailwind.config.js`, `postcss.config.js`). No hay plugin `@tailwindcss/typography`.
 - Alias de imports: `@/` = raíz del proyecto (`jsconfig.json`). Úsalo en imports nuevos.
